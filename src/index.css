@@ -1,0 +1,109 @@
+.calculator {
+  width: 260px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  background-color: #2f2e2e;
+  box-shadow: 0 4px 10px rgba(214, 45, 45, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+
+.calculator input {
+  width: 90%;
+  padding: 12px;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: right;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  align-items: normal;
+}
+
+.button-grid button {
+  padding: 10px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #7065bf;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  
+}
+
+.button-grid button:hover{
+  background-color: #649165;
+  color:#79908f;
+}
+.loginpart{ width: 200px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  background-color:white;
+  box-shadow: 0 4px 10px rgba(214, 45, 45, 0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  
+}
+.mylogin{
+  color:rgb(139, 135, 135);
+  font-family:Arial, Helvetica, sans-serif;
+  
+}
+.user{
+  
+   color:rgb(116, 112, 112);
+    
+}
+.user input{
+  width: 150px;
+   height: 25px;
+   border-radius: 10px;
+  color: rgb(73, 71, 71);
+border:2px solid lightgrey
+}
+input::placeholder{
+  color:lightgrey;
+}
+
+
+.pass{ color:#767272;
+}
+
+.pass input{width: 150px;
+   height: 25px;
+   border-radius: 10px;
+border:2px solid lightgrey
+
+}
+input::placeholder{
+  color:lightgrey;
+}
+.but{
+  color:#f6f4f4;
+   border-radius: 10px;
+   background-color:rgb(88, 113, 211);
+   width: 150px;
+   height: 30px;
+   border:2px solid lightgrey
+   
+  
+}
+.but:hover{
+  color: rgb(7, 175, 232);
+  background-color: lightblue;
+}
+
+
+
+
+
